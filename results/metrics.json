@@ -1,0 +1,102 @@
+{
+  "Urban drive, 25 \u00b0C": {
+    "Coulomb counting": {
+      "rmse": 21.409220832512197,
+      "max_after_10min": 25.17584983221033,
+      "final": -4.999912443566186,
+      "converged_s": null
+    },
+    "EKF": {
+      "rmse": 0.5348840010496636,
+      "max_after_10min": 1.166837102001797,
+      "final": 0.14478066823411517,
+      "converged_s": 0
+    },
+    "Neural network": {
+      "rmse": 0.2552080356732635,
+      "max_after_10min": 1.533037759832856,
+      "final": 0.13921213950979366,
+      "converged_s": 0
+    }
+  },
+  "Highway drive, 25 \u00b0C": {
+    "Coulomb counting": {
+      "rmse": 19.5368103883186,
+      "max_after_10min": 20.779451064330445,
+      "final": -4.995064383294926,
+      "converged_s": null
+    },
+    "EKF": {
+      "rmse": 0.38359388568628483,
+      "max_after_10min": 0.839620555794654,
+      "final": 0.11467476790198092,
+      "converged_s": 0
+    },
+    "Neural network": {
+      "rmse": 1.3258876611972101,
+      "max_after_10min": 3.0780112557343475,
+      "final": 0.9245244077731682,
+      "converged_s": 6031
+    }
+  },
+  "HPPC pulses, 25 \u00b0C": {
+    "Coulomb counting": {
+      "rmse": 19.54712246774395,
+      "max_after_10min": 20.995754780013442,
+      "final": -4.999999999993772,
+      "converged_s": null
+    },
+    "EKF": {
+      "rmse": 0.2525312933744978,
+      "max_after_10min": 0.6120418259538268,
+      "final": -0.17971957675668102,
+      "converged_s": 0
+    },
+    "Neural network": {
+      "rmse": 1.043346244311722,
+      "max_after_10min": 2.215963465869428,
+      "final": 0.5944535313268267,
+      "converged_s": 8046
+    }
+  },
+  "Urban drive, 10 \u00b0C (unseen temperature)": {
+    "Coulomb counting": {
+      "rmse": 21.617709360923666,
+      "max_after_10min": 25.56416423279314,
+      "final": -4.99144308958778,
+      "converged_s": null
+    },
+    "EKF": {
+      "rmse": 0.9019958011851286,
+      "max_after_10min": 1.4800785283596296,
+      "final": 0.019660554226981486,
+      "converged_s": 0
+    },
+    "Neural network": {
+      "rmse": 0.5694459893602123,
+      "max_after_10min": 1.8544190012437234,
+      "final": 0.2127671598159818,
+      "converged_s": 0
+    }
+  },
+  "Urban drive, aged cell (85 % capacity, +30 % resistance)": {
+    "Coulomb counting": {
+      "rmse": 15.725347802576394,
+      "max_after_10min": 19.893020297649887,
+      "final": -4.986557125996352,
+      "converged_s": null
+    },
+    "EKF": {
+      "rmse": 0.7304376100875974,
+      "max_after_10min": 1.2557925136506276,
+      "final": 0.42727606850130817,
+      "converged_s": 0
+    },
+    "Neural network": {
+      "rmse": 0.5705493591804215,
+      "max_after_10min": 1.5237300935640241,
+      "final": -0.05446246062735388,
+      "converged_s": 0
+    }
+  }
+}
